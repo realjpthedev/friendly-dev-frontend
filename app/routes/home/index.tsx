@@ -1,4 +1,6 @@
+import { useEffect } from "react";
 import type { Route } from "./+types/index";
+import Hero from "~/components/Hero";
 
 export function meta({}: Route.MetaArgs) {
 	return [
@@ -8,5 +10,9 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
-	return <>My App</>;
+	return (
+		<section>
+			<Hero />
+		</section>
+	);
 }
