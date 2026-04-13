@@ -66,7 +66,7 @@ const Navbar = () => {
 			</div>
 			{/* Mobile Nav */}
 			{menuOpen && (
-				<div className="md:hidden bg-gray-800 border-t border-gray-700 px-6 py-4 space-y-2 space-x-4 text-center">
+				<div className="md:hidden bg-gray-800 border-t border-gray-700 px-6 py-4 flex flex-col space-y-2 text-center">
 					<NavLink
 						onClick={() => setMenuOpen(false)}
 						className={({ isActive }) => (isActive ? active : base)}
