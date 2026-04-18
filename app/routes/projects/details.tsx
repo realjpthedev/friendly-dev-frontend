@@ -49,7 +49,7 @@ const ProjectDetailsPage = ({ loaderData }: Route.ComponentProps) => {
 						{project.title}
 					</h1>
 					<p className="text-gray-300 text-sm mb-4">
-						{new Date(project.date).toLocaleDateString()} • {project.category}
+						{new Date(project.date).toDateString()} • {project.category}
 					</p>
 					<p className="text-gray-200 mb-6">{project.description}</p>
 

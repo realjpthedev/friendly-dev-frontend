@@ -42,7 +42,7 @@ const BlogPostDetailsPage = ({ loaderData }: BlogPostDetailsPageProps) => {
 				{postMeta.title}
 			</h1>
 			<p className="text-sm text-gray-400 mb-6">
-				{new Date(postMeta.date).toLocaleDateString()}
+				{new Date(postMeta.date).toDateString()}
 			</p>
 			<div className="max-w-none mb-12 text-gray-100 prose prose-invert">
 				<ReactMarkdown>{markdown}</ReactMarkdown>
